@@ -1,0 +1,69 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA customer_details
+
+NOTE: Processing inline DATALINES (30 lines)
+
+NOTE: Read 30 rows from DATALINES.
+NOTE: Wrote customer_details (30 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA repayment
+
+NOTE: Processing inline DATALINES (21 lines)
+
+NOTE: Read 21 rows from DATALINES.
+NOTE: Wrote repayment (21 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA sanity_email_check
+
+
+NOTE: Read 30 rows from customer_details.
+NOTE: Wrote sanity_email_check (30 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA sanity_mobile_check
+
+
+NOTE: Read 30 rows from sanity_email_check.
+NOTE: Wrote sanity_mobile_check (30 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA final_customer_details
+
+
+NOTE: Read 30 rows from sanity_mobile_check.
+NOTE: Wrote final_customer_details (24 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA sanity_check5
+
+
+NOTE: Read 21 rows from repayment.
+NOTE: Wrote sanity_check5 (21 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=customer_details
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 30 rows from customer_details.
+NOTE: Wrote sorted_by_email (30 rows, 6 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC PRINT data=final_customer_details
+
+NOTE: PROC PRINT completed: 5 observations printed, 6 variables
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_payment_channel.spec.json
+NOTE: PROC FREQ statement used.

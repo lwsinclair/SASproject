@@ -1,0 +1,8 @@
+{
+  "bundle": "t004_proc_sgplot",
+  "source_file": "Project.sas",
+  "source_blob_sha": "",
+  "source_commit": "",
+  "tier": "real_data",
+  "notes": "PROC SGPLOT line graphs from Project.sas queries 11 and 15: customers per credit card product type, and customer count by spend category; customer_acquisition and spend built inline with DATALINES matching column shapes from the original XLS data; ODS PDF removed, produces SVG+PNG chart files"
+}

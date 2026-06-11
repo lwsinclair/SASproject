@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_sql_spend_analysis",
+  "source_file": "Project.sas",
+  "source_blob_sha": "",
+  "source_commit": "",
+  "tier": "real_data",
+  "notes": "SQL analytics from Project.sas: monthly spend per customer, category totals, top spenders by total amount, PROC UNIVARIATE for extreme observations; spend and customer_acquisition datasets built inline with mock data mirroring the XLS structure referenced in the original script (DATALINES substitution for unavailable XLS files)"
+}

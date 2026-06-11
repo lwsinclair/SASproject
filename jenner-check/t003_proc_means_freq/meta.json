@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_proc_means_freq",
+  "source_file": "Project.sas",
+  "source_blob_sha": "",
+  "source_commit": "",
+  "tier": "real_data",
+  "notes": "PROC FORMAT user-defined formats for gender and age groups, PROC FREQ gender-by-age cross-tabulation, and PROC MEANS product-type mean spend; customer_details from bundled CSV; spend built inline with DATALINES; ODS PDF paths removed"
+}

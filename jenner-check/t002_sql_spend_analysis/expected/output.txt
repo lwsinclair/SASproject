@@ -1,0 +1,98 @@
+customer  mon  total_spend
+--------  ---  -----------
+      A1  1.0      43000.0
+      A1  2.0      15000.0
+      A2  1.0      92000.0
+      A2  2.0      28000.0
+      A3  1.0      11000.0
+      A3  3.0      55000.0
+      A4  1.0      75000.0
+      A4  2.0      33000.0
+      A5  1.0      62000.0
+      A5  3.0      44000.0
+      A6  1.0      21000.0
+      A6  2.0      88000.0
+      A7  1.0      37000.0
+      A7  2.0      19000.0
+      A8  1.0      54000.0
+      A8  3.0      71000.0
+      A9  1.0      48000.0
+      A9  2.0      23000.0
+     A10  1.0      66000.0
+     A10  3.0      39000.0
+         type       sum
+-------------  --------
+         Food  400000.0
+       Travel  253000.0
+Entertainment  271000.0
+customer  total_spend
+--------  -----------
+      A8     125000.0
+      A2     120000.0
+      A6     109000.0
+      A4     108000.0
+      A5     106000.0
+     A10     105000.0
+      A9      71000.0
+      A3      66000.0
+      A1      58000.0
+      A7      56000.0
+                           Highest and lowest five customers depending upon their total spend                           
+
+                                                The UNIVARIATE Procedure
+                                                 Variable:  TOTAL_SPEND
+
+                                                        Moments
+
+N                                 10    Sum Weights                       10
+Mean                    92400.000000    Sum Observations       924000.000000
+Std Deviation           26563.132345    Variance              705600000.000000
+Skewness                   -0.359981    Kurtosis                   -1.816157
+Uncorrected SS        91728000000.000000    Corrected SS          6350400000.000000
+Coeff Variation            28.747979    Std Error Mean           8400.000000
+
+               Basic Statistical Measures               
+
+Location                 Variability                    
+--------  -------------  -------------  ----------------
+Mean       92400.000000  Std Deviation      26563.132345
+Median    105500.000000  Variance       705600000.000000
+Mode       56000.000000  Range              69000.000000
+
+Quantiles (Definition 5) 
+
+Quantile         Estimate
+----------  -------------
+0% Min       56000.000000
+1%           56000.000000
+5%           56000.000000
+10%          57000.000000
+25% Q1       66000.000000
+50% Median  105500.000000
+75% Q3      109000.000000
+90%         122500.000000
+95%         125000.000000
+99%         125000.000000
+100% Max    125000.000000
+
+              Extreme Observations              
+
+Lowest                   Highest                
+--------  -------------  --------  -------------
+Value      56000.000000  Value     106000.000000
+Value      58000.000000  Value     108000.000000
+Value      66000.000000  Value     109000.000000
+Value      71000.000000  Value     120000.000000
+Value     105000.000000  Value     125000.000000
+
+
+
+
+         Tests for Location          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Student's t                11  0.00000161
+Sign                        5  0.001953125
+Signed Rank                55  0.005062153
+

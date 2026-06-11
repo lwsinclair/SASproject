@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_sanity_checks",
+  "source_file": "Project.sas",
+  "source_blob_sha": "",
+  "source_commit": "",
+  "tier": "real_data",
+  "notes": "Customer details validation sanity checks (email format, mobile length, age threshold) plus repayment channel frequency; input data from bundled Customer_Details.csv and Repayment.csv; hardcoded Windows paths rewritten to relative; PROC SORT nodup replaced with standard sort (Jenner gap noted internally)"
+}

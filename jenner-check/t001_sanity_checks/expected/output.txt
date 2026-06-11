@@ -1,0 +1,27 @@
+                                     Customers passing all sanity checks (first 5)                                      
+
+  Obs  CUSTOMER  AGE       CITY                   EMAIL  GENDER  MOBILE_NUMBER
+    1  A1         34  BANGALORE  eddie@yahoomail.com     M          9045258449
+    2  A2         78  CALCUTTA   rose@hotmail.com        F          8834789103
+    3  A3         37  COCHIN     amy@yahoomail.com       F          9557690013
+    4  A5         37  BANGALORE  johnny@hotmail.com      F          9976623538
+    5  A6         21  DELHI      clifford@yahoomail.com  M          9591889392
+
+... 19 more observations (showing 5 of 24)
+
+                                     Customers passing all sanity checks (first 5)                                      
+
+valid_customers
+---------------
+             24
+                                             Repayment channel distribution                                             
+
+                                                   The FREQ Procedure
+
+Payment_Channel    Frequency    Percent
+----------------------------------------
+Credit_card                8     38.10
+Debit_card                 2      9.52
+Mobile_billing             7     33.33
+Paytm                      2      9.52
+Prepaid_card               2      9.52
